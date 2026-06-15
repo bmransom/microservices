@@ -28,7 +28,7 @@
     "express-async-errors": "^3.1.1",
     "express-validator": "^6.5.0",
     "jsonwebtoken": "^8.5.1",
-    "mongoose": "^5.9.20",
+    "mongoose": "^9.7.0",
     "ts-node-dev": "^1.0.0-pre.44",
     "typescript": "^3.9.3"
   },
@@ -36,7 +36,7 @@
     "@types/jest": "^26.0.3",
     "@types/supertest": "^2.0.10",
     "jest": "^26.1.0",
-    "mongodb-memory-server": "^6.6.1",
+    "mongodb-memory-server": "^11.2.0",
     "supertest": "^4.0.2",
     "ts-jest": "^26.1.1"
   }
